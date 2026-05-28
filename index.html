@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestur Suara Futuristik</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="header glass-panel">
+        <h1>AUDIO.SYS // KONTROL GESTUR</h1>
+        <p class="subtitle">
+            <span class="status-open">[ BUKA TANGAN: BYPASS ]</span>
+            <span class="status-fist">[ KEPAL TANGAN: EFEK AKTIF ]</span>
+        </p>
+        
+        <button id="startButton">INISIALISASI SISTEM</button>
+        <div id="status">Menunggu input pengguna...</div>
+
+        <div id="efekMenuContainer" class="menu-container">
+            <label for="effectSelect">PARAMETER MODULASI:</label>
+            <select id="effectSelect">
+                <option value="filter">1. Filter Sub-Akuatik (DJ)</option>
+                <option value="echo">2. Resonansi Ruang (Katedral)</option>
+                <option value="tremolo">3. Fluktuasi Gelombang (Tremolo)</option>
+                <option value="robot_echo">4. Modulator Sintetis (Robot + Gema)</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="video-container glass-panel">
+        <div class="scanline"></div> 
+        <video id="videoElement" autoplay playsinline></video>
+        <canvas id="canvasElement"></canvas>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
